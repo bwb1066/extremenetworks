@@ -19,7 +19,7 @@ const ICON_SPARKLE = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="
 const ICON_MENU = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>';
 const ICON_CLOSE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>';
 
-/* The sparkle action opens Onyx, the Brand Concierge. The widget is a remote
+/* The sparkle action opens Onyx, the Brand Chat. The widget is a remote
    module — nothing is fetched until the user hovers (prefetch) or clicks. */
 function wireConcierge(btn) {
   const glue = () => import('./concierge.js');
@@ -38,7 +38,7 @@ function wireConcierge(btn) {
       await openConcierge();
     } catch (e) {
       // eslint-disable-next-line no-console
-      console.error('brand concierge failed to open', e);
+      console.error('brand chat failed to open', e);
     } finally {
       btn.disabled = false;
     }
